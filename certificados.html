@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificados</title>
+</head>
+<style>
+    body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #6b6051;
+    color: black
+    
+}
+    h1, h2 {
+    color: black;
+}
+
+
+    .topo {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    .logo img {
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .barra-busca {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto;
+        width: 100%;
+        max-width: 600px;
+        border: 1px solid #ccc;
+        border-radius: 30px;
+        padding: 5px 20px;
+        background-color: black;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .barra-busca input[type="text"] {
+        flex: 1;
+        border: none;
+        outline: none;
+        font-size: 16px;
+        padding: 10px;
+        border-radius: 30px;
+    }
+
+    .barra-busca button {
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .barra-busca button img {
+        height: 20px;
+    }
+
+    .menu-secundario {
+        text-align: center;
+        margin-top: -10px;
+    }
+
+    .menu-secundario ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .menu-secundario li a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+    }
+
+    .menu-secundario li a:hover {
+        color: #8B4513;
+        text-decoration: underline;
+    }
+
+    .conteudo {
+        text-align: center;
+        padding: 60px 20px 20px 20px;
+        
+    }
+    #modalZoom {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+        animation: fadeIn 0.3s ease-in-out;
+    }
+
+    #modalZoom img {
+        max-width: 90%;
+        max-height: 90%;
+        box-shadow: 0 0 20px white;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    .certificado-card{
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        padding: 20px;
+        max-width: 800px;
+        margin: 40px auto;
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+    .certificado-card:hover{
+        transform: scale(1.02);
+    }
+    .certificado-card img{
+        width: 100%;
+        border-radius: 8px;
+        cursor: zoom-in;
+        
+        
+    }
+</style>
+<body>
+</head>
+
+    <nav class="menu-secundario">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="certificados.html">Certificados</a></li>
+        </ul>
+    </nav>
+
+    <div class="conteudo">
+        
+        <p>Confira abaixo o certificado de qualidade e origem do nosso café</p>
+    </div>
+
+    <div class="certificado-card">
+        <a href="#" onclick="abrirModal('imagens/1.png'); return false;">
+        <img src="imagens/1.png" alt="Certificado de origem de qualidade">
+    </a>
+    </div>
+
+    <div id="modalZoom" onclick="fecharModal()">
+        <span style="position: absolute; top: 20px; right: 30px; color: white; font-size: 30px; cursor: pointer;" onclick="fecharModal()">X</span>
+        <img id="imagemZoom" src="" alt="Imagem ampliada">
+    </div>
+
+    <script>
+        function abrirModal(src){
+            document.getElementById('imagemZoom').src = src;
+            document.getElementById('modalZoom').style.display = 'flex';
+            document.addEventListener('keydown', function(event){
+                if(event.key === "Escape") fecharModal();
+            });
+        }
+        function fecharModal(){
+            document.getElementById('modalZoom').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

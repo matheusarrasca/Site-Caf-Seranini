@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #3e2723;
+        padding: 10px 20px;
+    }
+
+    header img {
+        height: 50px;
+    }
+
+    nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+    }
+
+    .produtos {
+        padding: 20px;
+    }
+
+    .cartao-produto-horizontal {
+        display: flex;
+        align-items: flex-start;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 20px 0;
+        max-width: 500px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        background-color: #fff;
+        gap: 20px;
+    }
+
+    .cartao-produto-horizontal img {
+        width: 120px;
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+    }
+
+    .info-produto h3 {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    .info-produto p {
+        font-size: 16px;
+        color: #333;
+        margin: 10px 0;
+    }
+
+    .info-produto button {
+        background-color: #8B4513;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .info-produto button:hover {
+        background-color: #5c2e0d;
+    }
+
+    footer {
+        background-color: #3e2723;
+        color: white;
+        text-align: center;
+        padding: 50px;
+    }
+    .linha-produtos{
+        display: flex;
+        gap: 20px;
+        margin-left: 20px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .cartao-produto-horizontal{
+        flex: 1;
+        max-width: 620px;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo.png" alt="Seranini Café"></a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="contato.html">Contato</a>
+            <a href="certificados.html">Certificados</a>
+        </nav>
+    </header>
+    
+    <section class="produtos">
+        <h2>Nossos Produtos</h2>
+
+        <div class="linha-produtos">
+
+        <div class="cartao-produto-horizontal">
+            <img src="imagens/borcelle-store-549699a7d8584efa1317387929895274-640-0.webp" alt="Café moido">
+            <div class="info-produto">
+            <h3>Café moido 250g</h3>
+            <p>R$ 25,00</p>
+            <a href="https://wa.me/5544998587706?text=Olá,+quero+comprar+o+Café+moído+250g+por+R$25,00" 
+              target="_blank" 
+             class="botao-comprar">
+              Comprar
+            </a>
+            </div>
+        </div>
+
+        <div class="cartao-produto-horizontal">
+            <img src="imagens/borcelle-store-1-42e7e7d68f629c658117387934935061-640-0.webp" alt="Café moido">
+            <div class="info-produto">
+            <h3>Café moido 500g</h3>
+            <p>R$ 38,00</p>
+            <a href="https://wa.me/5544998587706?text=Olá,+quero+comprar+o+Café+moído+500g+por+R$38,00" 
+              target="_blank" 
+             class="botao-comprar">
+              Comprar
+            </a>
+            </div>
+        </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Seranini Café. Todos os direitos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/5544998587706?text=Olá,+quero+comprar+o+Café+Seranini+Gourmet" 
+   target="_blank" 
+   style="display:inline-block;
+          padding:10px 20px;
+          background-color:#25D366;
+          color:white;
+          text-decoration:none;
+          border-radius:8px;
+          font-weight:bold;">
+   Comprar pelo WhatsApp
+</a>
+</body>
+</html>
